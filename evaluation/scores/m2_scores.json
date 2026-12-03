@@ -1,0 +1,902 @@
+[
+  {
+    "brief_id": 1,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_001_seed_1.png",
+    "clipscore": 28.6484,
+    "imagereward": -1.1394,
+    "prompt": "Main subject: a 5kg ST25 Vietnamese rice bag, plastic retail packaging, bright green and yellow bag, red Vietnamese-style label area, large rice-grain window or rice bowl graphic on the front. The pro"
+  },
+  {
+    "brief_id": 1,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_001_seed_2.png",
+    "clipscore": 20.6245,
+    "imagereward": -2.2619,
+    "prompt": "Main subject: a 5kg ST25 Vietnamese rice bag, plastic retail packaging, bright green and yellow bag, red Vietnamese-style label area, large rice-grain window or rice bowl graphic on the front. The pro"
+  },
+  {
+    "brief_id": 2,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_002_seed_1.png",
+    "clipscore": 18.4693,
+    "imagereward": -1.2112,
+    "prompt": "Main subject: a glass bottle of traditional Phu Quoc fish sauce. The product packaging must be the largest and clearest object in the image. Composition: front-facing bottle packshot with wooden fish-"
+  },
+  {
+    "brief_id": 2,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_002_seed_2.png",
+    "clipscore": 22.0966,
+    "imagereward": -0.3477,
+    "prompt": "Main subject: a glass bottle of traditional Phu Quoc fish sauce. The product packaging must be the largest and clearest object in the image. Composition: front-facing bottle packshot with wooden fish-"
+  },
+  {
+    "brief_id": 3,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_003_seed_1.png",
+    "clipscore": 20.7269,
+    "imagereward": -1.1376,
+    "prompt": "Main subject: a packaged crispy breadstick snack. The product packaging must be the largest and clearest object in the image. Composition: packaged snack bag in the foreground, crisp bread sticks visi"
+  },
+  {
+    "brief_id": 3,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_003_seed_2.png",
+    "clipscore": 21.5807,
+    "imagereward": -0.966,
+    "prompt": "Main subject: a packaged crispy breadstick snack. The product packaging must be the largest and clearest object in the image. Composition: packaged snack bag in the foreground, crisp bread sticks visi"
+  },
+  {
+    "brief_id": 4,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_004_seed_1.png",
+    "clipscore": 28.423,
+    "imagereward": -0.5109,
+    "prompt": "Main subject: a subscription box of fresh organic vegetables. The product packaging must be the largest and clearest object in the image. Composition: fresh vegetable subscription box opened on a brig"
+  },
+  {
+    "brief_id": 4,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_004_seed_2.png",
+    "clipscore": 30.0392,
+    "imagereward": 0.7088,
+    "prompt": "Main subject: a subscription box of fresh organic vegetables. The product packaging must be the largest and clearest object in the image. Composition: fresh vegetable subscription box opened on a brig"
+  },
+  {
+    "brief_id": 5,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_005_seed_1.png",
+    "clipscore": 24.8484,
+    "imagereward": -0.4406,
+    "prompt": "Main subject: a premium fresh ramen meal kit. The product packaging must be the largest and clearest object in the image. Composition: ramen meal kit and finished ramen bowl on a small apartment kitch"
+  },
+  {
+    "brief_id": 5,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_005_seed_2.png",
+    "clipscore": 25.924,
+    "imagereward": -1.2324,
+    "prompt": "Main subject: a premium fresh ramen meal kit. The product packaging must be the largest and clearest object in the image. Composition: ramen meal kit and finished ramen bowl on a small apartment kitch"
+  },
+  {
+    "brief_id": 6,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_006_seed_1.png",
+    "clipscore": 26.2095,
+    "imagereward": 1.3192,
+    "prompt": "Main subject: a bag of baked purple sweet potato chips. The product packaging must be the largest and clearest object in the image. Composition: snack package beside a gym bag and yoga mat, chips visi"
+  },
+  {
+    "brief_id": 6,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_006_seed_2.png",
+    "clipscore": 27.8781,
+    "imagereward": 0.1701,
+    "prompt": "Main subject: a bag of baked purple sweet potato chips. The product packaging must be the largest and clearest object in the image. Composition: snack package beside a gym bag and yoga mat, chips visi"
+  },
+  {
+    "brief_id": 7,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_007_seed_1.png",
+    "clipscore": 21.3099,
+    "imagereward": -1.6818,
+    "prompt": "Main subject: a home-cooking beef pho sauce package. The product packaging must be the largest and clearest object in the image. Composition: sauce package beside a steaming bowl of beef pho in a warm"
+  },
+  {
+    "brief_id": 7,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_007_seed_2.png",
+    "clipscore": 22.1324,
+    "imagereward": -1.5729,
+    "prompt": "Main subject: a home-cooking beef pho sauce package. The product packaging must be the largest and clearest object in the image. Composition: sauce package beside a steaming bowl of beef pho in a warm"
+  },
+  {
+    "brief_id": 8,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_008_seed_1.png",
+    "clipscore": 19.7806,
+    "imagereward": -1.9475,
+    "prompt": "Main subject: a compact office rice ball lunch pack. The product packaging must be the largest and clearest object in the image. Composition: compact rice ball lunch pack on an office desk beside lapt"
+  },
+  {
+    "brief_id": 8,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_008_seed_2.png",
+    "clipscore": 19.2693,
+    "imagereward": -2.0477,
+    "prompt": "Main subject: a compact office rice ball lunch pack. The product packaging must be the largest and clearest object in the image. Composition: compact rice ball lunch pack on an office desk beside lapt"
+  },
+  {
+    "brief_id": 9,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_009_seed_1.png",
+    "clipscore": 17.1617,
+    "imagereward": -2.2468,
+    "prompt": "Main subject: a bag of whole-bean Dak Lak roasted coffee. The product packaging must be the largest and clearest object in the image. Composition: whole-bean coffee bag in foreground with coffee cherr"
+  },
+  {
+    "brief_id": 9,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_009_seed_2.png",
+    "clipscore": 19.9087,
+    "imagereward": -1.5448,
+    "prompt": "Main subject: a bag of whole-bean Dak Lak roasted coffee. The product packaging must be the largest and clearest object in the image. Composition: whole-bean coffee bag in foreground with coffee cherr"
+  },
+  {
+    "brief_id": 10,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_010_seed_1.png",
+    "clipscore": 21.0723,
+    "imagereward": -0.5861,
+    "prompt": "Main subject: an instant black pearl milk tea kit. The product packaging must be the largest and clearest object in the image. Composition: instant milk tea kit and prepared bubble tea cup on a cute s"
+  },
+  {
+    "brief_id": 10,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_010_seed_2.png",
+    "clipscore": 22.6408,
+    "imagereward": 0.304,
+    "prompt": "Main subject: an instant black pearl milk tea kit. The product packaging must be the largest and clearest object in the image. Composition: instant milk tea kit and prepared bubble tea cup on a cute s"
+  },
+  {
+    "brief_id": 11,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_011_seed_1.png",
+    "clipscore": 27.7184,
+    "imagereward": 0.4693,
+    "prompt": "Main subject: a natural coconut electrolyte drink bottle. The product packaging must be the largest and clearest object in the image. Composition: coconut electrolyte drink bottle after a morning work"
+  },
+  {
+    "brief_id": 11,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_011_seed_2.png",
+    "clipscore": 29.9334,
+    "imagereward": 1.3124,
+    "prompt": "Main subject: a natural coconut electrolyte drink bottle. The product packaging must be the largest and clearest object in the image. Composition: coconut electrolyte drink bottle after a morning work"
+  },
+  {
+    "brief_id": 12,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_012_seed_1.png",
+    "clipscore": 27.0838,
+    "imagereward": 0.0938,
+    "prompt": "Main subject: a 300ml bottled cold-pressed vegetable juice. The product packaging must be the largest and clearest object in the image. Composition: cold-pressed juice bottle on a bright office desk w"
+  },
+  {
+    "brief_id": 12,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_012_seed_2.png",
+    "clipscore": 27.859,
+    "imagereward": 0.5515,
+    "prompt": "Main subject: a 300ml bottled cold-pressed vegetable juice. The product packaging must be the largest and clearest object in the image. Composition: cold-pressed juice bottle on a bright office desk w"
+  },
+  {
+    "brief_id": 13,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_013_seed_1.png",
+    "clipscore": 26.9774,
+    "imagereward": 0.0718,
+    "prompt": "Main subject: a local craft beer with robusta coffee flavor. The product packaging must be the largest and clearest object in the image. Composition: craft beer bottle or can and filled glass on a roo"
+  },
+  {
+    "brief_id": 13,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_013_seed_2.png",
+    "clipscore": 27.7181,
+    "imagereward": 0.5184,
+    "prompt": "Main subject: a local craft beer with robusta coffee flavor. The product packaging must be the largest and clearest object in the image. Composition: craft beer bottle or can and filled glass on a roo"
+  },
+  {
+    "brief_id": 14,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_014_seed_1.png",
+    "clipscore": 21.7015,
+    "imagereward": -1.2071,
+    "prompt": "Main subject: an organic macadamia plant milk carton. The product packaging must be the largest and clearest object in the image. Composition: plant milk carton beside granola bowl on a clean breakfas"
+  },
+  {
+    "brief_id": 14,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_014_seed_2.png",
+    "clipscore": 22.7528,
+    "imagereward": -1.1242,
+    "prompt": "Main subject: an organic macadamia plant milk carton. The product packaging must be the largest and clearest object in the image. Composition: plant milk carton beside granola bowl on a clean breakfas"
+  },
+  {
+    "brief_id": 15,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_015_seed_1.png",
+    "clipscore": 22.557,
+    "imagereward": -1.5146,
+    "prompt": "Main subject: a boxed herbal stress-relief tea set. The product packaging must be the largest and clearest object in the image. Composition: herbal tea box and brewed cup in a cozy reading corner with"
+  },
+  {
+    "brief_id": 15,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_015_seed_2.png",
+    "clipscore": 23.5558,
+    "imagereward": -1.2731,
+    "prompt": "Main subject: a boxed herbal stress-relief tea set. The product packaging must be the largest and clearest object in the image. Composition: herbal tea box and brewed cup in a cozy reading corner with"
+  },
+  {
+    "brief_id": 16,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_016_seed_1.png",
+    "clipscore": 25.3043,
+    "imagereward": -0.4424,
+    "prompt": "Main subject: a vitamin C brightening serum bottle. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on this visual s"
+  },
+  {
+    "brief_id": 16,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_016_seed_2.png",
+    "clipscore": 27.7188,
+    "imagereward": 0.0194,
+    "prompt": "Main subject: a vitamin C brightening serum bottle. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on this visual s"
+  },
+  {
+    "brief_id": 17,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_017_seed_1.png",
+    "clipscore": 33.0284,
+    "imagereward": -0.4943,
+    "prompt": "Main subject: an SPF 50+ turmeric sunscreen tube. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on this visual sce"
+  },
+  {
+    "brief_id": 17,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_017_seed_2.png",
+    "clipscore": 29.7288,
+    "imagereward": -0.621,
+    "prompt": "Main subject: an SPF 50+ turmeric sunscreen tube. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on this visual sce"
+  },
+  {
+    "brief_id": 18,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_018_seed_1.png",
+    "clipscore": 24.855,
+    "imagereward": -0.4897,
+    "prompt": "Main subject: a vegan matte tinted lip balm. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on this visual scene: m"
+  },
+  {
+    "brief_id": 18,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_018_seed_2.png",
+    "clipscore": 28.1837,
+    "imagereward": -0.014,
+    "prompt": "Main subject: a vegan matte tinted lip balm. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on this visual scene: m"
+  },
+  {
+    "brief_id": 19,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_019_seed_1.png",
+    "clipscore": 24.8088,
+    "imagereward": 0.6306,
+    "prompt": "Main subject: a herbal shampoo bottle with soapberry and ginger. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on "
+  },
+  {
+    "brief_id": 19,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_019_seed_2.png",
+    "clipscore": 24.2032,
+    "imagereward": -1.244,
+    "prompt": "Main subject: a herbal shampoo bottle with soapberry and ginger. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on "
+  },
+  {
+    "brief_id": 20,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_020_seed_1.png",
+    "clipscore": 26.4925,
+    "imagereward": 1.228,
+    "prompt": "Main subject: a volcanic clay pore-cleansing mask jar. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on this visua"
+  },
+  {
+    "brief_id": 20,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_020_seed_2.png",
+    "clipscore": 26.5036,
+    "imagereward": 0.744,
+    "prompt": "Main subject: a volcanic clay pore-cleansing mask jar. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on this visua"
+  },
+  {
+    "brief_id": 21,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_021_seed_1.png",
+    "clipscore": 22.2889,
+    "imagereward": -1.4201,
+    "prompt": "Main subject: a Vietnamese lotus perfume bottle. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on this visual scen"
+  },
+  {
+    "brief_id": 21,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_021_seed_2.png",
+    "clipscore": 22.095,
+    "imagereward": -1.5227,
+    "prompt": "Main subject: a Vietnamese lotus perfume bottle. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on this visual scen"
+  },
+  {
+    "brief_id": 22,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_022_seed_1.png",
+    "clipscore": 26.6113,
+    "imagereward": 1.096,
+    "prompt": "Main subject: an alcohol-free Bulgarian rose toner bottle. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on this v"
+  },
+  {
+    "brief_id": 22,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_022_seed_2.png",
+    "clipscore": 20.6299,
+    "imagereward": -1.8231,
+    "prompt": "Main subject: an alcohol-free Bulgarian rose toner bottle. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on this v"
+  },
+  {
+    "brief_id": 23,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_023_seed_1.png",
+    "clipscore": 22.967,
+    "imagereward": -1.9958,
+    "prompt": "Main subject: a minimalist unisex linen shirt. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on this visual scene:"
+  },
+  {
+    "brief_id": 23,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_023_seed_2.png",
+    "clipscore": 24.6895,
+    "imagereward": -1.9338,
+    "prompt": "Main subject: a minimalist unisex linen shirt. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on this visual scene:"
+  },
+  {
+    "brief_id": 24,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_024_seed_1.png",
+    "clipscore": 29.6378,
+    "imagereward": 1.3973,
+    "prompt": "Main subject: a modern Vietnamese ao dai with brocade patterns. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on t"
+  },
+  {
+    "brief_id": 24,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_024_seed_2.png",
+    "clipscore": 31.5575,
+    "imagereward": 1.6484,
+    "prompt": "Main subject: a modern Vietnamese ao dai with brocade patterns. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on t"
+  },
+  {
+    "brief_id": 25,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_025_seed_1.png",
+    "clipscore": 23.8066,
+    "imagereward": -0.8605,
+    "prompt": "Main subject: a pair of recycled fabric streetwear sneakers. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on this"
+  },
+  {
+    "brief_id": 25,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_025_seed_2.png",
+    "clipscore": 25.4945,
+    "imagereward": -0.6669,
+    "prompt": "Main subject: a pair of recycled fabric streetwear sneakers. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on this"
+  },
+  {
+    "brief_id": 26,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_026_seed_1.png",
+    "clipscore": 28.6894,
+    "imagereward": 1.4931,
+    "prompt": "Main subject: a canvas tote bag with old town illustration. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on this "
+  },
+  {
+    "brief_id": 26,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_026_seed_2.png",
+    "clipscore": 26.202,
+    "imagereward": 1.5552,
+    "prompt": "Main subject: a canvas tote bag with old town illustration. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on this "
+  },
+  {
+    "brief_id": 27,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_027_seed_1.png",
+    "clipscore": 22.1063,
+    "imagereward": -2.2648,
+    "prompt": "Main subject: a UV-protective stretch bikini swimwear set. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on this v"
+  },
+  {
+    "brief_id": 27,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_027_seed_2.png",
+    "clipscore": 21.5008,
+    "imagereward": -2.2677,
+    "prompt": "Main subject: a UV-protective stretch bikini swimwear set. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on this v"
+  },
+  {
+    "brief_id": 28,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_028_seed_1.png",
+    "clipscore": 26.7377,
+    "imagereward": -1.8893,
+    "prompt": "Main subject: a handcrafted wooden watch made from agarwood. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on this"
+  },
+  {
+    "brief_id": 28,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_028_seed_2.png",
+    "clipscore": 28.0536,
+    "imagereward": -1.6556,
+    "prompt": "Main subject: a handcrafted wooden watch made from agarwood. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on this"
+  },
+  {
+    "brief_id": 29,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_029_seed_1.png",
+    "clipscore": 31.1725,
+    "imagereward": 0.3907,
+    "prompt": "Main subject: a two-day Sapa farm experience tour. The advertised place, experience or service must be the clearest focal point of the image, shown as a wide establishing scene. Composition: scene-fir"
+  },
+  {
+    "brief_id": 29,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_029_seed_2.png",
+    "clipscore": 31.6231,
+    "imagereward": 0.3835,
+    "prompt": "Main subject: a two-day Sapa farm experience tour. The advertised place, experience or service must be the clearest focal point of the image, shown as a wide establishing scene. Composition: scene-fir"
+  },
+  {
+    "brief_id": 30,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_030_seed_1.png",
+    "clipscore": 25.9663,
+    "imagereward": -0.87,
+    "prompt": "Main subject: a sustainable waterfront homestay in Hoi An. The advertised place, experience or service must be the clearest focal point of the image, shown as a wide establishing scene. Composition: s"
+  },
+  {
+    "brief_id": 30,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_030_seed_2.png",
+    "clipscore": 25.2084,
+    "imagereward": -1.706,
+    "prompt": "Main subject: a sustainable waterfront homestay in Hoi An. The advertised place, experience or service must be the clearest focal point of the image, shown as a wide establishing scene. Composition: s"
+  },
+  {
+    "brief_id": 31,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_031_seed_1.png",
+    "clipscore": 32.9616,
+    "imagereward": -1.4226,
+    "prompt": "Main subject: a North-South train travel pass with five stops. The advertised place, experience or service must be the clearest focal point of the image, shown as a wide establishing scene. Compositio"
+  },
+  {
+    "brief_id": 31,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_031_seed_2.png",
+    "clipscore": 33.4033,
+    "imagereward": -0.9685,
+    "prompt": "Main subject: a North-South train travel pass with five stops. The advertised place, experience or service must be the clearest focal point of the image, shown as a wide establishing scene. Compositio"
+  },
+  {
+    "brief_id": 32,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_032_seed_1.png",
+    "clipscore": 29.7984,
+    "imagereward": -0.0508,
+    "prompt": "Main subject: a luxury four-day Da Nang golf travel package. The advertised place, experience or service must be the clearest focal point of the image, shown as a wide establishing scene. Composition:"
+  },
+  {
+    "brief_id": 32,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_032_seed_2.png",
+    "clipscore": 31.7913,
+    "imagereward": 0.6296,
+    "prompt": "Main subject: a luxury four-day Da Nang golf travel package. The advertised place, experience or service must be the clearest focal point of the image, shown as a wide establishing scene. Composition:"
+  },
+  {
+    "brief_id": 33,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_033_seed_1.png",
+    "clipscore": 29.6649,
+    "imagereward": -0.1174,
+    "prompt": "Main subject: a three-day Phong Nha nature photography tour. The advertised place, experience or service must be the clearest focal point of the image, shown as a wide establishing scene. Composition:"
+  },
+  {
+    "brief_id": 33,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_033_seed_2.png",
+    "clipscore": 28.8873,
+    "imagereward": 0.0672,
+    "prompt": "Main subject: a three-day Phong Nha nature photography tour. The advertised place, experience or service must be the clearest focal point of the image, shown as a wide establishing scene. Composition:"
+  },
+  {
+    "brief_id": 34,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_034_seed_1.png",
+    "clipscore": 27.7599,
+    "imagereward": -1.5313,
+    "prompt": "Main subject: a five-day Da Lat meditation retreat. The advertised place, experience or service must be the clearest focal point of the image, shown as a wide establishing scene. Composition: scene-fi"
+  },
+  {
+    "brief_id": 34,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_034_seed_2.png",
+    "clipscore": 28.5395,
+    "imagereward": -1.6061,
+    "prompt": "Main subject: a five-day Da Lat meditation retreat. The advertised place, experience or service must be the clearest focal point of the image, shown as a wide establishing scene. Composition: scene-fi"
+  },
+  {
+    "brief_id": 35,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_035_seed_1.png",
+    "clipscore": 24.4852,
+    "imagereward": -1.0358,
+    "prompt": "Main subject: an online IELTS course advertising visual. The advertised place, experience or service must be the clearest focal point of the image, shown as a wide establishing scene. Composition: sce"
+  },
+  {
+    "brief_id": 35,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_035_seed_2.png",
+    "clipscore": 19.8561,
+    "imagereward": -1.9801,
+    "prompt": "Main subject: an online IELTS course advertising visual. The advertised place, experience or service must be the clearest focal point of the image, shown as a wide establishing scene. Composition: sce"
+  },
+  {
+    "brief_id": 36,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_036_seed_1.png",
+    "clipscore": 20.6141,
+    "imagereward": -0.9238,
+    "prompt": "Main subject: a children's Python coding learning app. The advertised place, experience or service must be the clearest focal point of the image, shown as a wide establishing scene. Composition: scene"
+  },
+  {
+    "brief_id": 36,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_036_seed_2.png",
+    "clipscore": 21.7582,
+    "imagereward": -0.7103,
+    "prompt": "Main subject: a children's Python coding learning app. The advertised place, experience or service must be the clearest focal point of the image, shown as a wide establishing scene. Composition: scene"
+  },
+  {
+    "brief_id": 37,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_037_seed_1.png",
+    "clipscore": 24.815,
+    "imagereward": -0.2869,
+    "prompt": "Main subject: a freelance content marketing online course. The advertised place, experience or service must be the clearest focal point of the image, shown as a wide establishing scene. Composition: s"
+  },
+  {
+    "brief_id": 37,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_037_seed_2.png",
+    "clipscore": 21.764,
+    "imagereward": -0.3396,
+    "prompt": "Main subject: a freelance content marketing online course. The advertised place, experience or service must be the clearest focal point of the image, shown as a wide establishing scene. Composition: s"
+  },
+  {
+    "brief_id": 38,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_038_seed_1.png",
+    "clipscore": 21.4732,
+    "imagereward": 0.4948,
+    "prompt": "Main subject: a personal finance mindset book for people in their twenties. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial compositio"
+  },
+  {
+    "brief_id": 38,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_038_seed_2.png",
+    "clipscore": 24.1354,
+    "imagereward": 0.0637,
+    "prompt": "Main subject: a personal finance mindset book for people in their twenties. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial compositio"
+  },
+  {
+    "brief_id": 39,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_039_seed_1.png",
+    "clipscore": 23.9676,
+    "imagereward": -0.3555,
+    "prompt": "Main subject: an adult beginner-friendly painting class. The advertised place, experience or service must be the clearest focal point of the image, shown as a wide establishing scene. Composition: sce"
+  },
+  {
+    "brief_id": 39,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_039_seed_2.png",
+    "clipscore": 25.9619,
+    "imagereward": -0.7641,
+    "prompt": "Main subject: an adult beginner-friendly painting class. The advertised place, experience or service must be the clearest focal point of the image, shown as a wide establishing scene. Composition: sce"
+  },
+  {
+    "brief_id": 40,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_040_seed_1.png",
+    "clipscore": 25.7622,
+    "imagereward": -0.7233,
+    "prompt": "Main subject: a 30-day beginner stock investing course. The advertised place, experience or service must be the clearest focal point of the image, shown as a wide establishing scene. Composition: scen"
+  },
+  {
+    "brief_id": 40,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_040_seed_2.png",
+    "clipscore": 26.2004,
+    "imagereward": -0.6408,
+    "prompt": "Main subject: a 30-day beginner stock investing course. The advertised place, experience or service must be the clearest focal point of the image, shown as a wide establishing scene. Composition: scen"
+  },
+  {
+    "brief_id": 41,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_041_seed_1.png",
+    "clipscore": 19.2345,
+    "imagereward": -2.0895,
+    "prompt": "Main subject: a soft-skills training program for final-year students. The advertised place, experience or service must be the clearest focal point of the image, shown as a wide establishing scene. Com"
+  },
+  {
+    "brief_id": 41,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_041_seed_2.png",
+    "clipscore": 18.5631,
+    "imagereward": -2.0466,
+    "prompt": "Main subject: a soft-skills training program for final-year students. The advertised place, experience or service must be the clearest focal point of the image, shown as a wide establishing scene. Com"
+  },
+  {
+    "brief_id": 42,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_042_seed_1.png",
+    "clipscore": 26.6888,
+    "imagereward": -1.2324,
+    "prompt": "Main subject: a handcrafted Van Phuc silk scarf. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on this visual scen"
+  },
+  {
+    "brief_id": 42,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_042_seed_2.png",
+    "clipscore": 25.9398,
+    "imagereward": -1.1954,
+    "prompt": "Main subject: a handcrafted Van Phuc silk scarf. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on this visual scen"
+  },
+  {
+    "brief_id": 43,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_043_seed_1.png",
+    "clipscore": 28.8675,
+    "imagereward": 1.689,
+    "prompt": "Main subject: a jar of pure U Minh Ha forest honey. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on this visual s"
+  },
+  {
+    "brief_id": 43,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_043_seed_2.png",
+    "clipscore": 25.9567,
+    "imagereward": -0.905,
+    "prompt": "Main subject: a jar of pure U Minh Ha forest honey. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on this visual s"
+  },
+  {
+    "brief_id": 44,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_044_seed_1.png",
+    "clipscore": 27.2565,
+    "imagereward": 1.126,
+    "prompt": "Main subject: a hand-engraved Bat Trang ceramic tea set. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on this vis"
+  },
+  {
+    "brief_id": 44,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_044_seed_2.png",
+    "clipscore": 25.9127,
+    "imagereward": 1.3362,
+    "prompt": "Main subject: a hand-engraved Bat Trang ceramic tea set. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on this vis"
+  },
+  {
+    "brief_id": 45,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_045_seed_1.png",
+    "clipscore": 19.2392,
+    "imagereward": -2.2585,
+    "prompt": "Main subject: a bag of light-roast Cau Dat Arabica coffee. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on this v"
+  },
+  {
+    "brief_id": 45,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_045_seed_2.png",
+    "clipscore": 23.2727,
+    "imagereward": -2.2797,
+    "prompt": "Main subject: a bag of light-roast Cau Dat Arabica coffee. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on this v"
+  },
+  {
+    "brief_id": 46,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_046_seed_1.png",
+    "clipscore": 18.0727,
+    "imagereward": -1.0925,
+    "prompt": "Main subject: a Tet gift box of Tay Ninh shrimp salt. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on this visual"
+  },
+  {
+    "brief_id": 46,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_046_seed_2.png",
+    "clipscore": 19.0793,
+    "imagereward": -0.5947,
+    "prompt": "Main subject: a Tet gift box of Tay Ninh shrimp salt. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on this visual"
+  },
+  {
+    "brief_id": 47,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_047_seed_1.png",
+    "clipscore": 25.847,
+    "imagereward": -1.5061,
+    "prompt": "Main subject: a Hue conical hat with royal embroidery. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on this visua"
+  },
+  {
+    "brief_id": 47,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_047_seed_2.png",
+    "clipscore": 25.0955,
+    "imagereward": -0.9806,
+    "prompt": "Main subject: a Hue conical hat with royal embroidery. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on this visua"
+  },
+  {
+    "brief_id": 48,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_048_seed_1.png",
+    "clipscore": 26.567,
+    "imagereward": 0.8001,
+    "prompt": "Main subject: an organic Phu Quoc black pepper grinder. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on this visu"
+  },
+  {
+    "brief_id": 48,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_048_seed_2.png",
+    "clipscore": 25.4409,
+    "imagereward": -0.9975,
+    "prompt": "Main subject: an organic Phu Quoc black pepper grinder. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on this visu"
+  },
+  {
+    "brief_id": 49,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_049_seed_1.png",
+    "clipscore": 30.381,
+    "imagereward": -0.2767,
+    "prompt": "Main subject: a large Binh Duong lacquer painting for interiors. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on "
+  },
+  {
+    "brief_id": 49,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_049_seed_2.png",
+    "clipscore": 29.1168,
+    "imagereward": -0.3841,
+    "prompt": "Main subject: a large Binh Duong lacquer painting for interiors. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on "
+  },
+  {
+    "brief_id": 50,
+    "method": "M2",
+    "seed_index": 1,
+    "output_path": "outputs/generated/M2_top1/brief_050_seed_1.png",
+    "clipscore": 24.9132,
+    "imagereward": -0.4667,
+    "prompt": "Main subject: a Tay Nguyen rice wine gift bottle. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on this visual sce"
+  },
+  {
+    "brief_id": 50,
+    "method": "M2",
+    "seed_index": 2,
+    "output_path": "outputs/generated/M2_top1/brief_050_seed_2.png",
+    "clipscore": 21.0239,
+    "imagereward": -1.9971,
+    "prompt": "Main subject: a Tay Nguyen rice wine gift bottle. The product packaging must be the largest and clearest object in the image. Composition: product-first commercial composition based on this visual sce"
+  }
+]

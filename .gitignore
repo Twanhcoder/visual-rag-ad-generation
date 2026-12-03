@@ -1,0 +1,23 @@
+# Models and runtime
+ComfyUI/
+.venv/
+
+# Heavy data: see "Data" in README.md
+datasets/
+chroma_db/
+outputs/generated*/
+outputs/references/
+outputs/retrieval_v3/references/
+outputs/experiment_log.jsonl
+*.zip
+
+# API keys
+.env
+.env.*
+*.key
+evaluation/*_key.txt
+
+# Python and macOS
+__pycache__/
+*.pyc
+.DS_Store

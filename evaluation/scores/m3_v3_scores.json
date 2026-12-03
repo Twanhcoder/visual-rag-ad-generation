@@ -1,0 +1,902 @@
+[
+  {
+    "brief_id": 1,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_001_seed_1.png",
+    "clipscore": 30.8682,
+    "imagereward": 0.7484,
+    "prompt": "A high-resolution, warm-lit product photograph of a 5kg ST25 Vietnamese rice bag with matte green-and-yellow retail packaging and a red label area, standing on a wooden family dinner table beside a bo"
+  },
+  {
+    "brief_id": 1,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_001_seed_2.png",
+    "clipscore": 31.8852,
+    "imagereward": 0.9167,
+    "prompt": "A high-resolution, warm-lit product photograph of a 5kg ST25 Vietnamese rice bag with matte green-and-yellow retail packaging and a red label area, standing on a wooden family dinner table beside a bo"
+  },
+  {
+    "brief_id": 2,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_002_seed_1.png",
+    "clipscore": 24.5237,
+    "imagereward": -0.0538,
+    "prompt": "A high-resolution, natural-light product photograph of a glass bottle of traditional Phu Quoc fish sauce with amber-brown liquid and a paper label, set before old wooden fermentation barrels at a coas"
+  },
+  {
+    "brief_id": 2,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_002_seed_2.png",
+    "clipscore": 27.8176,
+    "imagereward": -0.0863,
+    "prompt": "A high-resolution, natural-light product photograph of a glass bottle of traditional Phu Quoc fish sauce with amber-brown liquid and a paper label, set before old wooden fermentation barrels at a coas"
+  },
+  {
+    "brief_id": 3,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_003_seed_1.png",
+    "clipscore": 29.059,
+    "imagereward": 0.8993,
+    "prompt": "A high-resolution, flash-lit product photograph of a crinkled retail pack of crispy bread sticks with a few sticks spilling out, on a dim dorm-room table during a late-night snack. Punchy direct flash"
+  },
+  {
+    "brief_id": 3,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_003_seed_2.png",
+    "clipscore": 30.6801,
+    "imagereward": 1.4234,
+    "prompt": "A high-resolution, flash-lit product photograph of a crinkled retail pack of crispy bread sticks with a few sticks spilling out, on a dim dorm-room table during a late-night snack. Punchy direct flash"
+  },
+  {
+    "brief_id": 4,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_004_seed_1.png",
+    "clipscore": 31.0823,
+    "imagereward": 1.3664,
+    "prompt": "A high-resolution, bright natural-light product photograph of an opened cardboard subscription box of fresh organic vegetables on a clean morning kitchen counter. Soft airy daylight from a window. Sli"
+  },
+  {
+    "brief_id": 4,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_004_seed_2.png",
+    "clipscore": 29.6377,
+    "imagereward": 1.7606,
+    "prompt": "A high-resolution, bright natural-light product photograph of an opened cardboard subscription box of fresh organic vegetables on a clean morning kitchen counter. Soft airy daylight from a window. Sli"
+  },
+  {
+    "brief_id": 5,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_005_seed_1.png",
+    "clipscore": 31.0327,
+    "imagereward": -0.4168,
+    "prompt": "A high-resolution, moody product photograph of a premium fresh ramen meal kit beside a finished steaming ramen bowl on a small apartment kitchen counter at night. Warm practical kitchen light with ris"
+  },
+  {
+    "brief_id": 5,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_005_seed_2.png",
+    "clipscore": 29.112,
+    "imagereward": -0.0827,
+    "prompt": "A high-resolution, moody product photograph of a premium fresh ramen meal kit beside a finished steaming ramen bowl on a small apartment kitchen counter at night. Warm practical kitchen light with ris"
+  },
+  {
+    "brief_id": 6,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_006_seed_1.png",
+    "clipscore": 33.7257,
+    "imagereward": -1.1097,
+    "prompt": "A high-resolution, colorful product photograph of a matte pouch of baked purple sweet-potato chips beside a gym bag and yoga mat, chips scattered nearby. Bright clean daylight. Front shot with a 35mm "
+  },
+  {
+    "brief_id": 6,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_006_seed_2.png",
+    "clipscore": 36.569,
+    "imagereward": 0.2168,
+    "prompt": "A high-resolution, colorful product photograph of a matte pouch of baked purple sweet-potato chips beside a gym bag and yoga mat, chips scattered nearby. Bright clean daylight. Front shot with a 35mm "
+  },
+  {
+    "brief_id": 7,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_007_seed_1.png",
+    "clipscore": 28.5159,
+    "imagereward": -0.2891,
+    "prompt": "A high-resolution, warm product photograph of a home-cooking beef pho sauce pack beside a steaming bowl of pho in a cozy home kitchen with faded family photos on the wall. Warm nostalgic light with so"
+  },
+  {
+    "brief_id": 7,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_007_seed_2.png",
+    "clipscore": 30.2079,
+    "imagereward": -0.0845,
+    "prompt": "A high-resolution, warm product photograph of a home-cooking beef pho sauce pack beside a steaming bowl of pho in a cozy home kitchen with faded family photos on the wall. Warm nostalgic light with so"
+  },
+  {
+    "brief_id": 8,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_008_seed_1.png",
+    "clipscore": 31.8143,
+    "imagereward": 0.4523,
+    "prompt": "A high-resolution, clean product photograph of a compact office rice-ball lunch pack on a tidy work desk beside a laptop and chopsticks during a short lunch break. Neutral daylight. Slightly top-down "
+  },
+  {
+    "brief_id": 8,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_008_seed_2.png",
+    "clipscore": 35.505,
+    "imagereward": 1.5265,
+    "prompt": "A high-resolution, clean product photograph of a compact office rice-ball lunch pack on a tidy work desk beside a laptop and chopsticks during a short lunch break. Neutral daylight. Slightly top-down "
+  },
+  {
+    "brief_id": 9,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_009_seed_1.png",
+    "clipscore": 34.9793,
+    "imagereward": 0.5249,
+    "prompt": "A high-resolution, earthy product photograph of a kraft bag of whole-bean Dak Lak roasted coffee with beans spilling out, red coffee cherries and a farmer's hands in the misty background. Soft sunrise"
+  },
+  {
+    "brief_id": 9,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_009_seed_2.png",
+    "clipscore": 31.984,
+    "imagereward": 1.4448,
+    "prompt": "A high-resolution, earthy product photograph of a kraft bag of whole-bean Dak Lak roasted coffee with beans spilling out, red coffee cherries and a farmer's hands in the misty background. Soft sunrise"
+  },
+  {
+    "brief_id": 10,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_010_seed_1.png",
+    "clipscore": 32.8504,
+    "imagereward": 1.7453,
+    "prompt": "A high-resolution, pastel product photograph of an instant black-pearl milk tea kit beside a prepared bubble-tea cup with tapioca pearls on a cute study desk with wall stickers. Soft bright light. Fro"
+  },
+  {
+    "brief_id": 10,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_010_seed_2.png",
+    "clipscore": 30.7504,
+    "imagereward": 1.1882,
+    "prompt": "A high-resolution, pastel product photograph of an instant black-pearl milk tea kit beside a prepared bubble-tea cup with tapioca pearls on a cute study desk with wall stickers. Soft bright light. Fro"
+  },
+  {
+    "brief_id": 11,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_011_seed_1.png",
+    "clipscore": 31.3077,
+    "imagereward": -1.0157,
+    "prompt": "A high-resolution, fresh product photograph of a natural coconut electrolyte drink bottle with condensation droplets and a sweat towel beside it, just after a morning run. Bright early sunlight. Front"
+  },
+  {
+    "brief_id": 11,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_011_seed_2.png",
+    "clipscore": 31.4763,
+    "imagereward": -1.0607,
+    "prompt": "A high-resolution, fresh product photograph of a natural coconut electrolyte drink bottle with condensation droplets and a sweat towel beside it, just after a morning run. Bright early sunlight. Front"
+  },
+  {
+    "brief_id": 12,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_012_seed_1.png",
+    "clipscore": 31.8141,
+    "imagereward": -0.0286,
+    "prompt": "A high-resolution, wellness product photograph of a 300ml bottle of cold-pressed vegetable juice with cold condensation on a bright office desk beside a planner and fresh vegetables. Soft natural morn"
+  },
+  {
+    "brief_id": 12,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_012_seed_2.png",
+    "clipscore": 30.347,
+    "imagereward": -0.2229,
+    "prompt": "A high-resolution, wellness product photograph of a 300ml bottle of cold-pressed vegetable juice with cold condensation on a bright office desk beside a planner and fresh vegetables. Soft natural morn"
+  },
+  {
+    "brief_id": 13,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_013_seed_1.png",
+    "clipscore": 29.9666,
+    "imagereward": 1.6537,
+    "prompt": "A high-resolution, nightlife product photograph of a local craft beer bottle and a filled glass with foam on a dark rooftop-bar table at night, friends blurred behind. Cool bar highlights with cold co"
+  },
+  {
+    "brief_id": 13,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_013_seed_2.png",
+    "clipscore": 28.4745,
+    "imagereward": 1.2633,
+    "prompt": "A high-resolution, nightlife product photograph of a local craft beer bottle and a filled glass with foam on a dark rooftop-bar table at night, friends blurred behind. Cool bar highlights with cold co"
+  },
+  {
+    "brief_id": 14,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_014_seed_1.png",
+    "clipscore": 32.7123,
+    "imagereward": 1.6077,
+    "prompt": "A high-resolution, minimalist product photograph of an organic macadamia plant-milk carton beside a granola bowl on a clean breakfast table. Soft white daylight. Front shot with a 50mm lens. Cream whi"
+  },
+  {
+    "brief_id": 14,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_014_seed_2.png",
+    "clipscore": 30.733,
+    "imagereward": 1.3998,
+    "prompt": "A high-resolution, minimalist product photograph of an organic macadamia plant-milk carton beside a granola bowl on a clean breakfast table. Soft white daylight. Front shot with a 50mm lens. Cream whi"
+  },
+  {
+    "brief_id": 15,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_015_seed_1.png",
+    "clipscore": 35.6792,
+    "imagereward": 0.236,
+    "prompt": "A high-resolution, cozy product photograph of a boxed herbal stress-relief tea set with a brewed cup in a dim reading corner, candlelight and a soft blanket, rain on the window. Warm low candlelight. "
+  },
+  {
+    "brief_id": 15,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_015_seed_2.png",
+    "clipscore": 32.8937,
+    "imagereward": 0.3709,
+    "prompt": "A high-resolution, cozy product photograph of a boxed herbal stress-relief tea set with a brewed cup in a dim reading corner, candlelight and a soft blanket, rain on the window. Warm low candlelight. "
+  },
+  {
+    "brief_id": 16,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_016_seed_1.png",
+    "clipscore": 29.9481,
+    "imagereward": 1.2614,
+    "prompt": "A high-resolution, clean product photograph of a vitamin C 15% brightening serum bottle centered on a bright bathroom vanity in morning light beside skincare items. Soft natural sunlight from a mirror"
+  },
+  {
+    "brief_id": 16,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_016_seed_2.png",
+    "clipscore": 33.1404,
+    "imagereward": 1.522,
+    "prompt": "A high-resolution, clean product photograph of a vitamin C 15% brightening serum bottle centered on a bright bathroom vanity in morning light beside skincare items. Soft natural sunlight from a mirror"
+  },
+  {
+    "brief_id": 17,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_017_seed_1.png",
+    "clipscore": 31.9662,
+    "imagereward": 1.7971,
+    "prompt": "A high-resolution, bright product photograph of an SPF 50+ turmeric sunscreen tube resting on warm beach sand under tropical sunlight. Vivid direct sunlight. Front close shot with a 50mm lens. Buttery"
+  },
+  {
+    "brief_id": 17,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_017_seed_2.png",
+    "clipscore": 32.5704,
+    "imagereward": 1.6987,
+    "prompt": "A high-resolution, bright product photograph of an SPF 50+ turmeric sunscreen tube resting on warm beach sand under tropical sunlight. Vivid direct sunlight. Front close shot with a 50mm lens. Buttery"
+  },
+  {
+    "brief_id": 18,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_018_seed_1.png",
+    "clipscore": 34.8044,
+    "imagereward": 1.1361,
+    "prompt": "A high-resolution, editorial flat-lay product photograph of a vegan matte tinted lip balm surrounded by dried flowers and green leaves in earthy tones. Soft diffused studio light. Top-down shot with a"
+  },
+  {
+    "brief_id": 18,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_018_seed_2.png",
+    "clipscore": 36.4549,
+    "imagereward": 1.0846,
+    "prompt": "A high-resolution, editorial flat-lay product photograph of a vegan matte tinted lip balm surrounded by dried flowers and green leaves in earthy tones. Soft diffused studio light. Top-down shot with a"
+  },
+  {
+    "brief_id": 19,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_019_seed_1.png",
+    "clipscore": 31.1412,
+    "imagereward": -1.5494,
+    "prompt": "A high-resolution, fresh product photograph of a herbal shampoo bottle with soapberry and ginger on a clean bathroom shelf, light rain outside and water droplets on wet hair nearby. Cool clean dayligh"
+  },
+  {
+    "brief_id": 19,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_019_seed_2.png",
+    "clipscore": 30.4128,
+    "imagereward": -0.9532,
+    "prompt": "A high-resolution, fresh product photograph of a herbal shampoo bottle with soapberry and ginger on a clean bathroom shelf, light rain outside and water droplets on wet hair nearby. Cool clean dayligh"
+  },
+  {
+    "brief_id": 20,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_020_seed_1.png",
+    "clipscore": 33.2847,
+    "imagereward": 0.0085,
+    "prompt": "A high-resolution, playful product photograph of a volcanic clay pore-cleansing mask jar on a bright bathroom counter with a smiling self-care selfie moment blurred behind. Fresh even light. Front sho"
+  },
+  {
+    "brief_id": 20,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_020_seed_2.png",
+    "clipscore": 31.7259,
+    "imagereward": 0.2203,
+    "prompt": "A high-resolution, playful product photograph of a volcanic clay pore-cleansing mask jar on a bright bathroom counter with a smiling self-care selfie moment blurred behind. Fresh even light. Front sho"
+  },
+  {
+    "brief_id": 21,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_021_seed_1.png",
+    "clipscore": 33.3556,
+    "imagereward": 1.7562,
+    "prompt": "A high-resolution, poetic product photograph of a Vietnamese lotus perfume bottle at the edge of a lotus pond at sunrise, white silk fabric softly draped. Gentle golden morning light. Front three-quar"
+  },
+  {
+    "brief_id": 21,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_021_seed_2.png",
+    "clipscore": 30.7141,
+    "imagereward": 1.2058,
+    "prompt": "A high-resolution, poetic product photograph of a Vietnamese lotus perfume bottle at the edge of a lotus pond at sunrise, white silk fabric softly draped. Gentle golden morning light. Front three-quar"
+  },
+  {
+    "brief_id": 22,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_022_seed_1.png",
+    "clipscore": 29.8651,
+    "imagereward": 0.6718,
+    "prompt": "A high-resolution, gentle flat-lay product photograph of an alcohol-free Bulgarian rose toner bottle with cotton pads and a small round mirror in soft pink pastel tones. Soft even light. Top-down shot"
+  },
+  {
+    "brief_id": 22,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_022_seed_2.png",
+    "clipscore": 33.3985,
+    "imagereward": 1.725,
+    "prompt": "A high-resolution, gentle flat-lay product photograph of an alcohol-free Bulgarian rose toner bottle with cotton pads and a small round mirror in soft pink pastel tones. Soft even light. Top-down shot"
+  },
+  {
+    "brief_id": 23,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_023_seed_1.png",
+    "clipscore": 30.1562,
+    "imagereward": -0.9564,
+    "prompt": "A high-resolution, cozy editorial product photograph of a minimalist unisex linen shirt laid on a small balcony in early morning with a coffee cup beside it. Soft warm morning daylight. Slightly top-d"
+  },
+  {
+    "brief_id": 23,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_023_seed_2.png",
+    "clipscore": 31.3652,
+    "imagereward": -0.8144,
+    "prompt": "A high-resolution, cozy editorial product photograph of a minimalist unisex linen shirt laid on a small balcony in early morning with a coffee cup beside it. Soft warm morning daylight. Slightly top-d"
+  },
+  {
+    "brief_id": 24,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_024_seed_1.png",
+    "clipscore": 37.6987,
+    "imagereward": 1.7477,
+    "prompt": "A high-resolution, luxury editorial photograph of a modern Vietnamese ao dai with brocade patterns displayed in an ancient courtyard, warm light and yellow chrysanthemums around. Warm golden light. Fu"
+  },
+  {
+    "brief_id": 24,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_024_seed_2.png",
+    "clipscore": 37.0941,
+    "imagereward": 1.8104,
+    "prompt": "A high-resolution, luxury editorial photograph of a modern Vietnamese ao dai with brocade patterns displayed in an ancient courtyard, warm light and yellow chrysanthemums around. Warm golden light. Fu"
+  },
+  {
+    "brief_id": 25,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_025_seed_1.png",
+    "clipscore": 33.7608,
+    "imagereward": 0.6243,
+    "prompt": "A high-resolution, street-documentary product photograph of a pair of recycled-fabric streetwear sneakers on a Hanoi walking street with confident urban styling. Natural overcast city light. Low front"
+  },
+  {
+    "brief_id": 25,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_025_seed_2.png",
+    "clipscore": 32.5509,
+    "imagereward": 0.5541,
+    "prompt": "A high-resolution, street-documentary product photograph of a pair of recycled-fabric streetwear sneakers on a Hanoi walking street with confident urban styling. Natural overcast city light. Low front"
+  },
+  {
+    "brief_id": 26,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_026_seed_1.png",
+    "clipscore": 32.8699,
+    "imagereward": 0.7136,
+    "prompt": "A high-resolution, analog-film product photograph of a canvas tote bag printed with old-town illustrations, held in a bustling old-quarter street scene. Warm nostalgic film light. Front shot with a 35"
+  },
+  {
+    "brief_id": 26,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_026_seed_2.png",
+    "clipscore": 32.994,
+    "imagereward": 0.799,
+    "prompt": "A high-resolution, analog-film product photograph of a canvas tote bag printed with old-town illustrations, held in a bustling old-quarter street scene. Warm nostalgic film light. Front shot with a 35"
+  },
+  {
+    "brief_id": 27,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_027_seed_1.png",
+    "clipscore": 33.4356,
+    "imagereward": 1.1113,
+    "prompt": "A high-resolution, vibrant editorial photograph of a UV-protective bikini swimwear set on a sunny beach with splashing white waves. Bright sunny daylight. Front shot with a 50mm lens. Sunny yellow, tu"
+  },
+  {
+    "brief_id": 27,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_027_seed_2.png",
+    "clipscore": 31.8506,
+    "imagereward": 1.2612,
+    "prompt": "A high-resolution, vibrant editorial photograph of a UV-protective bikini swimwear set on a sunny beach with splashing white waves. Bright sunny daylight. Front shot with a 50mm lens. Sunny yellow, tu"
+  },
+  {
+    "brief_id": 28,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_028_seed_1.png",
+    "clipscore": 34.5272,
+    "imagereward": 0.7726,
+    "prompt": "A high-resolution, minimalist product photograph of a handcrafted agarwood wooden watch on an artisan workbench, a craftsman's hands carving in the warm-lit workshop behind. Warm focused workshop ligh"
+  },
+  {
+    "brief_id": 28,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_028_seed_2.png",
+    "clipscore": 34.5209,
+    "imagereward": 0.9739,
+    "prompt": "A high-resolution, minimalist product photograph of a handcrafted agarwood wooden watch on an artisan workbench, a craftsman's hands carving in the warm-lit workshop behind. Warm focused workshop ligh"
+  },
+  {
+    "brief_id": 29,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_029_seed_1.png",
+    "clipscore": 28.7166,
+    "imagereward": 1.0568,
+    "prompt": "A photorealistic wide-angle scene of a two-day Sa Pa farm experience, a family harvesting vegetables on green terraced rice fields with misty hills. Soft misty morning light. Wide establishing shot wi"
+  },
+  {
+    "brief_id": 29,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_029_seed_2.png",
+    "clipscore": 28.3541,
+    "imagereward": 0.9428,
+    "prompt": "A photorealistic wide-angle scene of a two-day Sa Pa farm experience, a family harvesting vegetables on green terraced rice fields with misty hills. Soft misty morning light. Wide establishing shot wi"
+  },
+  {
+    "brief_id": 30,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_030_seed_1.png",
+    "clipscore": 32.1515,
+    "imagereward": 1.18,
+    "prompt": "A photorealistic wide scene of a sustainable waterfront homestay on the Thu Bon river in Hoi An at festival night, glowing lanterns reflected on the water. Warm lantern glow reflecting on the river. W"
+  },
+  {
+    "brief_id": 30,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_030_seed_2.png",
+    "clipscore": 34.5645,
+    "imagereward": 1.212,
+    "prompt": "A photorealistic wide scene of a sustainable waterfront homestay on the Thu Bon river in Hoi An at festival night, glowing lanterns reflected on the water. Warm lantern glow reflecting on the river. W"
+  },
+  {
+    "brief_id": 31,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_031_seed_1.png",
+    "clipscore": 31.4485,
+    "imagereward": 1.2607,
+    "prompt": "A photorealistic scene of a North-South train journey viewed through the carriage window as green rice fields rush past. Soft natural daylight. Over-the-shoulder shot with a 35mm lens. Blue and sunset"
+  },
+  {
+    "brief_id": 31,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_031_seed_2.png",
+    "clipscore": 32.2193,
+    "imagereward": 1.1805,
+    "prompt": "A photorealistic scene of a North-South train journey viewed through the carriage window as green rice fields rush past. Soft natural daylight. Over-the-shoulder shot with a 35mm lens. Blue and sunset"
+  },
+  {
+    "brief_id": 32,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_032_seed_1.png",
+    "clipscore": 30.17,
+    "imagereward": 1.5597,
+    "prompt": "A photorealistic wide scene of a luxury Da Nang golf course at early morning with light mist and the ocean in the distance. Soft prestige morning light. Wide establishing shot with a 24mm lens. Golf g"
+  },
+  {
+    "brief_id": 32,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_032_seed_2.png",
+    "clipscore": 31.5304,
+    "imagereward": 1.635,
+    "prompt": "A photorealistic wide scene of a luxury Da Nang golf course at early morning with light mist and the ocean in the distance. Soft prestige morning light. Wide establishing shot with a 24mm lens. Golf g"
+  },
+  {
+    "brief_id": 33,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_033_seed_1.png",
+    "clipscore": 32.4132,
+    "imagereward": 0.1647,
+    "prompt": "A photorealistic scene inside a vast Phong Nha cave with jungle sunbeams filtering down onto explorers below. Dramatic shafts of light in deep shadow. Wide low-angle shot with a 16mm lens. Cave turquo"
+  },
+  {
+    "brief_id": 33,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_033_seed_2.png",
+    "clipscore": 35.8152,
+    "imagereward": 1.2886,
+    "prompt": "A photorealistic scene inside a vast Phong Nha cave with jungle sunbeams filtering down onto explorers below. Dramatic shafts of light in deep shadow. Wide low-angle shot with a 16mm lens. Cave turquo"
+  },
+  {
+    "brief_id": 34,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_034_seed_1.png",
+    "clipscore": 34.3771,
+    "imagereward": 0.9862,
+    "prompt": "A photorealistic scene of a Da Lat meditation retreat, a person in a warm sweater walking through a misty pine forest at dawn with visible breath. Cool soft dawn mist. Wide shot with a 35mm lens. Fore"
+  },
+  {
+    "brief_id": 34,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_034_seed_2.png",
+    "clipscore": 34.4277,
+    "imagereward": -1.1868,
+    "prompt": "A photorealistic scene of a Da Lat meditation retreat, a person in a warm sweater walking through a misty pine forest at dawn with visible breath. Cool soft dawn mist. Wide shot with a 35mm lens. Fore"
+  },
+  {
+    "brief_id": 35,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_035_seed_1.png",
+    "clipscore": 31.8948,
+    "imagereward": 1.2257,
+    "prompt": "A photorealistic scene of a happy student holding a foreign university acceptance letter at a study desk with tears of joy. Warm hopeful daylight. Medium shot with a 50mm lens. Academic navy blue and "
+  },
+  {
+    "brief_id": 35,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_035_seed_2.png",
+    "clipscore": 33.9336,
+    "imagereward": 1.5327,
+    "prompt": "A photorealistic scene of a happy student holding a foreign university acceptance letter at a study desk with tears of joy. Warm hopeful daylight. Medium shot with a 50mm lens. Academic navy blue and "
+  },
+  {
+    "brief_id": 36,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_036_seed_1.png",
+    "clipscore": 34.119,
+    "imagereward": 0.9722,
+    "prompt": "A photorealistic scene of a child coding on a laptop with a colorful code screen, smiling in focus. Bright playful light. Medium shot with a 50mm lens. Technical purple and youthful blue color palette"
+  },
+  {
+    "brief_id": 36,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_036_seed_2.png",
+    "clipscore": 33.6415,
+    "imagereward": 1.2706,
+    "prompt": "A photorealistic scene of a child coding on a laptop with a colorful code screen, smiling in focus. Bright playful light. Medium shot with a 50mm lens. Technical purple and youthful blue color palette"
+  },
+  {
+    "brief_id": 37,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_037_seed_1.png",
+    "clipscore": 29.048,
+    "imagereward": -0.3483,
+    "prompt": "A photorealistic scene of a freelance content creator working on a laptop with many tabs open in a bright coffee shop with a free-working vibe. Warm cafe daylight. Medium shot with a 35mm lens. Deep o"
+  },
+  {
+    "brief_id": 37,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_037_seed_2.png",
+    "clipscore": 28.2951,
+    "imagereward": -0.276,
+    "prompt": "A photorealistic scene of a freelance content creator working on a laptop with many tabs open in a bright coffee shop with a free-working vibe. Warm cafe daylight. Medium shot with a 35mm lens. Deep o"
+  },
+  {
+    "brief_id": 38,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_038_seed_1.png",
+    "clipscore": 33.9187,
+    "imagereward": 0.4027,
+    "prompt": "A high-resolution product photograph of a personal-finance mindset book on a tidy desk beside a planner and neon highlighters. Clean natural daylight. Slightly top-down shot with a 50mm lens. Brass go"
+  },
+  {
+    "brief_id": 38,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_038_seed_2.png",
+    "clipscore": 34.1458,
+    "imagereward": 1.5085,
+    "prompt": "A high-resolution product photograph of a personal-finance mindset book on a tidy desk beside a planner and neon highlighters. Clean natural daylight. Slightly top-down shot with a 50mm lens. Brass go"
+  },
+  {
+    "brief_id": 39,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_039_seed_1.png",
+    "clipscore": 29.1687,
+    "imagereward": -0.637,
+    "prompt": "A photorealistic scene of an adult beginner painting class in a warm cozy studio, adults laughing at easels with palettes full of color. Warm inviting light. Wide shot with a 35mm lens. Warm yellow an"
+  },
+  {
+    "brief_id": 39,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_039_seed_2.png",
+    "clipscore": 30.9373,
+    "imagereward": -0.5928,
+    "prompt": "A photorealistic scene of an adult beginner painting class in a warm cozy studio, adults laughing at easels with palettes full of color. Warm inviting light. Wide shot with a 35mm lens. Warm yellow an"
+  },
+  {
+    "brief_id": 40,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_040_seed_1.png",
+    "clipscore": 29.7478,
+    "imagereward": 0.7846,
+    "prompt": "A photorealistic scene of a beginner stock-investing lesson, a green trading chart on a laptop screen beside a coffee cup in morning light. Bright morning light. Medium shot with a 50mm lens. Financia"
+  },
+  {
+    "brief_id": 40,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_040_seed_2.png",
+    "clipscore": 31.2156,
+    "imagereward": 1.5332,
+    "prompt": "A photorealistic scene of a beginner stock-investing lesson, a green trading chart on a laptop screen beside a coffee cup in morning light. Bright morning light. Medium shot with a 50mm lens. Financia"
+  },
+  {
+    "brief_id": 41,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_041_seed_1.png",
+    "clipscore": 29.4115,
+    "imagereward": 1.5276,
+    "prompt": "A photorealistic scene of a lively soft-skills workshop for final-year students with a flip chart and an engaged mentor. Bright professional light. Wide shot with a 35mm lens. Professional blue and en"
+  },
+  {
+    "brief_id": 41,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_041_seed_2.png",
+    "clipscore": 24.4911,
+    "imagereward": 1.5013,
+    "prompt": "A photorealistic scene of a lively soft-skills workshop for final-year students with a flip chart and an engaged mentor. Bright professional light. Wide shot with a 35mm lens. Professional blue and en"
+  },
+  {
+    "brief_id": 42,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_042_seed_1.png",
+    "clipscore": 33.1909,
+    "imagereward": -1.8393,
+    "prompt": "A high-resolution, vibrant product photograph of a smartphone with a colorful custom-printed phone case standing upright on a sticker-covered desk beside an open laptop, soft neon lights glowing nearb"
+  },
+  {
+    "brief_id": 42,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_042_seed_2.png",
+    "clipscore": 34.7067,
+    "imagereward": -0.2313,
+    "prompt": "A high-resolution, vibrant product photograph of a smartphone with a colorful custom-printed phone case standing upright on a sticker-covered desk beside an open laptop, soft neon lights glowing nearb"
+  },
+  {
+    "brief_id": 43,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_043_seed_1.png",
+    "clipscore": 28.0139,
+    "imagereward": 0.2742,
+    "prompt": "A high-resolution, clean product photograph of a pair of wireless noise-cancelling earbuds with their charging case open on a dorm-room study desk beside textbooks and a laptop, soft daylight from a l"
+  },
+  {
+    "brief_id": 43,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_043_seed_2.png",
+    "clipscore": 27.3789,
+    "imagereward": 0.3785,
+    "prompt": "A high-resolution, clean product photograph of a pair of wireless noise-cancelling earbuds with their charging case open on a dorm-room study desk beside textbooks and a laptop, soft daylight from a l"
+  },
+  {
+    "brief_id": 44,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_044_seed_1.png",
+    "clipscore": 30.9037,
+    "imagereward": 0.125,
+    "prompt": "A high-resolution, minimal product photograph of a compact 20000mAh fast-charging power bank resting beside an open work bag at an airport gate, a smartphone charging cable connected. Clean neutral da"
+  },
+  {
+    "brief_id": 44,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_044_seed_2.png",
+    "clipscore": 31.6775,
+    "imagereward": 0.6364,
+    "prompt": "A high-resolution, minimal product photograph of a compact 20000mAh fast-charging power bank resting beside an open work bag at an airport gate, a smartphone charging cable connected. Clean neutral da"
+  },
+  {
+    "brief_id": 45,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_045_seed_1.png",
+    "clipscore": 32.3257,
+    "imagereward": 1.7803,
+    "prompt": "A high-resolution product photograph of a bag of light-roast Cau Dat Arabica coffee on a workbench, a misty Cau Dat coffee hill and a roasting drum behind. Soft highland mist light. Front shot with a "
+  },
+  {
+    "brief_id": 45,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_045_seed_2.png",
+    "clipscore": 30.7053,
+    "imagereward": 0.734,
+    "prompt": "A high-resolution product photograph of a bag of light-roast Cau Dat Arabica coffee on a workbench, a misty Cau Dat coffee hill and a roasting drum behind. Soft highland mist light. Front shot with a "
+  },
+  {
+    "brief_id": 46,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_046_seed_1.png",
+    "clipscore": 31.5347,
+    "imagereward": 0.9225,
+    "prompt": "A high-resolution, clean product photograph of a smart touch-control LED desk lamp glowing softly over a tidy study desk with neatly stacked books in the evening. Soft warm-white lamp light with a gen"
+  },
+  {
+    "brief_id": 46,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_046_seed_2.png",
+    "clipscore": 30.8779,
+    "imagereward": 1.2747,
+    "prompt": "A high-resolution, clean product photograph of a smart touch-control LED desk lamp glowing softly over a tidy study desk with neatly stacked books in the evening. Soft warm-white lamp light with a gen"
+  },
+  {
+    "brief_id": 47,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_047_seed_1.png",
+    "clipscore": 35.1927,
+    "imagereward": 1.1411,
+    "prompt": "A high-resolution, rugged product photograph of a mini waterproof bluetooth speaker clipped to a hiking backpack strap on a mountain camping trail, water droplets visible on its casing. Bright outdoor"
+  },
+  {
+    "brief_id": 47,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_047_seed_2.png",
+    "clipscore": 35.0019,
+    "imagereward": 1.4792,
+    "prompt": "A high-resolution, rugged product photograph of a mini waterproof bluetooth speaker clipped to a hiking backpack strap on a mountain camping trail, water droplets visible on its casing. Bright outdoor"
+  },
+  {
+    "brief_id": 48,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_048_seed_1.png",
+    "clipscore": 34.3072,
+    "imagereward": 0.7429,
+    "prompt": "A high-resolution, vibrant product photograph of a budget mechanical gaming keyboard glowing with colorful RGB backlighting on a small gaming desk, a bright monitor screen blurred behind. Dynamic RGB "
+  },
+  {
+    "brief_id": 48,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_048_seed_2.png",
+    "clipscore": 34.2634,
+    "imagereward": 0.0291,
+    "prompt": "A high-resolution, vibrant product photograph of a budget mechanical gaming keyboard glowing with colorful RGB backlighting on a small gaming desk, a bright monitor screen blurred behind. Dynamic RGB "
+  },
+  {
+    "brief_id": 49,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_049_seed_1.png",
+    "clipscore": 29.9788,
+    "imagereward": 0.0162,
+    "prompt": "A high-resolution, practical product photograph of a phone livestream clamp stand holding a smartphone at a home livestream selling corner, a ring light glowing beside neatly arranged products. Soft r"
+  },
+  {
+    "brief_id": 49,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_049_seed_2.png",
+    "clipscore": 32.7024,
+    "imagereward": 0.3172,
+    "prompt": "A high-resolution, practical product photograph of a phone livestream clamp stand holding a smartphone at a home livestream selling corner, a ring light glowing beside neatly arranged products. Soft r"
+  },
+  {
+    "brief_id": 50,
+    "method": "M3",
+    "seed_index": 1,
+    "output_path": "outputs/generated_v3/M3_topk/brief_050_seed_1.png",
+    "clipscore": 32.1422,
+    "imagereward": 0.6254,
+    "prompt": "A high-resolution, energetic product photograph of an affordable smart health watch worn on a wrist mid-stride during a morning jog, its screen clearly displaying a heart-rate reading. Bright crisp mo"
+  },
+  {
+    "brief_id": 50,
+    "method": "M3",
+    "seed_index": 2,
+    "output_path": "outputs/generated_v3/M3_topk/brief_050_seed_2.png",
+    "clipscore": 32.6039,
+    "imagereward": 0.3239,
+    "prompt": "A high-resolution, energetic product photograph of an affordable smart health watch worn on a wrist mid-stride during a morning jog, its screen clearly displaying a heart-rate reading. Bright crisp mo"
+  }
+]

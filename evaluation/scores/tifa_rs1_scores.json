@@ -1,0 +1,6402 @@
+[
+  {
+    "brief_id": 1,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 1,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 2,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 2,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 3,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 3,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 4,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 4,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 5,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 5,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 6,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 6,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 7,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 7,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 8,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 8,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 9,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 9,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 10,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 10,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 11,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 11,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 12,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 12,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 13,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 13,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 14,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 14,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 15,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 15,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 16,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 16,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 17,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 17,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 18,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 18,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 19,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 19,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 20,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 20,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 21,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 21,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 22,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 22,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 23,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 23,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 24,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 24,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 25,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 25,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 26,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 26,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 27,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 27,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 28,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 28,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 29,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 29,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 30,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 30,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 31,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 31,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 32,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 32,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 33,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 33,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 34,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 34,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 35,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 35,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.1667,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 36,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 36,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 37,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 37,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 38,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 38,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 39,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 39,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.1667,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 40,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 40,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 41,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 41,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 42,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 42,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 43,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 43,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 44,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.1667,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 44,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 45,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 45,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 46,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 46,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 47,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 47,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 48,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 48,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 49,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 49,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 50,
+    "method": "M0",
+    "seed_index": 1,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 50,
+    "method": "M0",
+    "seed_index": 2,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 1,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 1,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 2,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 2,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 3,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 3,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 4,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 4,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 5,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.1667,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 5,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.1667,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 6,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 6,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 7,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.1667,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 7,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 8,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 8,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 9,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 9,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 10,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 10,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.1667,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 11,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 11,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 12,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 12,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 13,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 13,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 14,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 14,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 15,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 15,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 16,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 16,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 17,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 17,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 18,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 18,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 19,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 19,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 20,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 20,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 21,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 21,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 22,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 22,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 23,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 23,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 24,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.1667,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 24,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 25,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 25,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 26,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 26,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 27,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 27,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 28,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.1667,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 28,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 29,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 29,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 30,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 30,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 31,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 31,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 32,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 32,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 33,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 33,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 34,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 34,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 35,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 35,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 36,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 36,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 37,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 37,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 38,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 38,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 39,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 39,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 40,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 40,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 41,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 41,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 42,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 42,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 43,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 43,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 44,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 44,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 45,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 45,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 46,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 46,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 47,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 47,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 48,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 48,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 49,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 49,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 50,
+    "method": "M1",
+    "seed_index": 1,
+    "tifa": 0.1667,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 50,
+    "method": "M1",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 1,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 1,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 2,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.1667,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 2,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 3,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.1667,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 3,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.1667,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 4,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 4,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 5,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 5,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.1667,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 6,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 6,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 7,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 7,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 8,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 8,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 9,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 9,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 10,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 10,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.1667,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 11,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 11,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 12,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 12,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 13,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 13,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 14,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 14,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 15,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 15,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 16,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 16,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 17,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 17,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 18,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 18,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 19,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 19,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.1667,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 20,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 20,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 21,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.1667,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 21,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.1667,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 22,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 22,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 23,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 23,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.1667,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 24,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 24,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 25,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 25,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      0
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 26,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 26,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 27,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 27,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 28,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 28,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 29,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 29,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 30,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 30,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 31,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 31,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 32,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 32,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 33,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 33,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 34,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 34,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 35,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 35,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 36,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 36,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 37,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 37,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 38,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 38,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 39,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.1667,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 39,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 40,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 40,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 41,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.1667,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 41,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 42,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 42,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 43,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 43,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 44,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 44,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 45,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 45,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 46,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.1667,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 46,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 47,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 47,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 48,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 48,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 49,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 49,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 50,
+    "method": "M2",
+    "seed_index": 1,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 50,
+    "method": "M2",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 1,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 1,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 2,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 2,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 3,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 3,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 4,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 4,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 5,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.1667,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 5,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 6,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 6,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 7,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 7,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.1667,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 8,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 8,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Thực phẩm"
+  },
+  {
+    "brief_id": 9,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 9,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 10,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 10,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 11,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 11,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 12,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 12,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 13,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 13,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 14,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 14,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 15,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 15,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 16,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 16,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 17,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 17,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 18,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 18,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.1667,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 19,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 19,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 20,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 20,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 21,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 21,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 22,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 22,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "industry": "Mỹ phẩm"
+  },
+  {
+    "brief_id": 23,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 23,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 24,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.1667,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 24,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.1667,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 25,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 25,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 26,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 26,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 27,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 27,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 28,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 28,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "industry": "Thời trang"
+  },
+  {
+    "brief_id": 29,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 29,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 30,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 30,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 31,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 31,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 32,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 32,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 33,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 33,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 34,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 34,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "industry": "Du lịch"
+  },
+  {
+    "brief_id": 35,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 35,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 36,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 36,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.1667,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 37,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 37,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 38,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 38,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 39,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.1667,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 39,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.1667,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 40,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 40,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 41,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.1667,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 41,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "industry": "Giáo dục"
+  },
+  {
+    "brief_id": 42,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 42,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.1667,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 43,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 43,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 44,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 44,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 45,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 45,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.6667,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "industry": "Đồ uống"
+  },
+  {
+    "brief_id": 46,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 46,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 47,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 47,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 48,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 48,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.3333,
+    "n_q": 6,
+    "answers": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 49,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 1.0,
+    "n_q": 6,
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 49,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.0,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 50,
+    "method": "M3",
+    "seed_index": 1,
+    "tifa": 0.8333,
+    "n_q": 6,
+    "answers": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  },
+  {
+    "brief_id": 50,
+    "method": "M3",
+    "seed_index": 2,
+    "tifa": 0.5,
+    "n_q": 6,
+    "answers": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "industry": "Điện tử & phụ kiện công nghệ"
+  }
+]
