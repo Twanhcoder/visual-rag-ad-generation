@@ -17,7 +17,7 @@ The study retrieves reference images with CLIP and injects them into an unmodifi
 | V2 | Rewritten English prose | Unsplash Lite | Differ per condition |
 | V3 | V2 prompts, 8 briefs replaced | Pitt Ads (28,559 images) | Shared across conditions |
 
-All conditions use SDXL Base 1.0 at 1024×1024, 30 DPM++ 2M steps and CFG 6.5. IP-Adapter uses weight 0.3 and `end_at` 0.8 (0.4 for Table 3).
+All conditions use SDXL Base 1.0 at 1024×1024, 30 DPM++ 2M steps and CFG 6.5. IP-Adapter uses weight 0.3 and `end_at` 0.8, except in the ablations: `end_at` 0.4 and 0.6 (Table 3) and weights 0.25, 0.20 and 0.10 (weight sweep, V3 M3). A further V2 run regenerates M1–M3 with the seed of M0 on the 42 common briefs (Sec. 2.5).
 
 ## Quick check: reproduce the paper's tables
 
@@ -31,7 +31,7 @@ pip install scipy
 python evaluation/reproduce_paper_tables.py
 ```
 
-The script recomputes Tables 2 and 3 from the per-image scores in `evaluation/scores/`.
+The script recomputes Tables 2 and 3 from the per-image scores in `evaluation/scores/`, then the brief-level tests with Holm correction for `end_at`, the IP-Adapter weight sweep and the shared-seed V2 run.
 
 ## Data in this repository
 
@@ -186,7 +186,11 @@ This scores V1 to V3 in one session, about 1,200 API calls over 2 to 3 hours. V1
 | V2, M1–M3 | `prompts_v2.json` | `sdxl_ip_adapter`, `sdxl_ip_adapter_multi` | `m1_v2`, `m2_v2`, `m3_v2` |
 | V3, M0 | `prompts_v3_m0_cfg65.json` | `sdxl_text_only_cfg65` | `m0_v3_cfg65` |
 | V3, M1–M3 | `prompts_v3.json` | `sdxl_ip_adapter`, `sdxl_ip_adapter_multi` | `m1_v3`, `m2_v3`, `m3_v3` |
-| Table 3, `end_at` 0.4 | `prompts_v2_early04_full.json` | `sdxl_ip_adapter_early04`, `sdxl_ip_adapter_multi_early04` | `m2_early04`, `m3_early04` |
+| Table 3, V2, `end_at` 0.4 | `prompts_v2_early04_full.json` | `sdxl_ip_adapter_early04`, `sdxl_ip_adapter_multi_early04` | `m2_early04`, `m3_early04` |
+| Table 3, V3 M3, `end_at` 0.4 / 0.6 | `prompts_v3_e04.json`, `prompts_v3_e06.json` | `sdxl_ip_adapter_multi_early04`, `sdxl_ip_adapter_multi_e06` | `m3_v3_e04`, `m3_v3_e06` |
+| Weight sweep, V3 M3, 0.25 / 0.20 / 0.10 | `prompts_w025.json`, `prompts_w020.json`, `prompts_w010.json` | `sdxl_ip_adapter_multi_w025`, `_w020`, `_w010` | `m3_w025`, `m3_w020`, `m3_w010` |
+| V2 M1–M3, shared seed (42 briefs) | `prompts_v2_g0_sharedseed.json` | `sdxl_ip_adapter`, `sdxl_ip_adapter_multi` | `m1_v2_g0`, `m2_v2_g0`, `m3_v2_g0` |
+| VQAScore / HPSv2 | | | `vqa_hps_scores` (V1–V3), `vqa_hps_scores_g0g1` (the three rows above) |
 | TIFA, V1 / V2 / V3 | | | `tifa_rs1`, `tifa_rs2`, `tifa_rs3` |
 
 ## Repository layout
@@ -204,9 +208,9 @@ evaluation/scores/       Per-image scores behind the paper's tables
 ## Reproducibility notes
 
 - **Treat the committed prompt files as authoritative.** `prompt_builder_v3.py` and `prompt_builder.py --briefs briefs_legacy_v1v2.json` rebuild `prompts_v3.json` and `prompts.json` exactly. `prompt_builder_v2.py` no longer rebuilds `prompts_v2.json`, because the prompts of 8 briefs in that script were later replaced for V3.
-- **V1 and V2 regeneration needs Unsplash images.** That bank is no longer part of the pipeline. `outputs/retrieval_results.json` records each reference's `source_url`, but downloading them is not automated. The V1 and V2 generated images are available in the release.
+- **V1 and V2 regeneration needs Unsplash images.** That bank is no longer part of the pipeline. `outputs/retrieval_results.json` and `data/reference_images_used.csv` record each reference's Unsplash image identifier, not the image or its URL; the images must be obtained from the Unsplash Lite Dataset. The V1 and V2 generated images are available in the release.
 - **V2 and V3 compare on 42 briefs.** Eight briefs were rewritten between them, so direct comparisons exclude those.
-- **TIFA is not deterministic.** The VQA model runs at temperature 0.2 on a hosted endpoint, so a rescoring will differ slightly. Compare conditions only within one scoring session, as the `tifa_rs*` files do.
+- **TIFA is not deterministic.** The VQA model runs at temperature 0.2 on a hosted endpoint, so a rescoring will differ slightly. Compare conditions only within one scoring session, as the `tifa_rs*` files do. The VLM used for TIFA (Llama-3.2-90B-Vision on NVIDIA NIM) was retired by the provider in December 2026, so the `end_at` 0.6, weight-sweep and shared-seed runs report VQAScore instead of TIFA.
 - **Image regeneration may not match pixel for pixel** on different hardware or library versions, even with the same seed.
 
 ## License
